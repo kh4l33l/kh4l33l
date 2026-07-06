@@ -11,8 +11,8 @@ I'm a WordPress product engineer who builds plugins, integrations, and SaaS prod
 
 ## Projects
 
-- 🚀 **SMEData** – A VTU platform for airtime, data bundles, cable TV, electricity bills, and other digital services.
-- 💰 **CycleSave** – A ROSCA (rotating savings and credit association) engine for WordPress, enabling communities to run digital thrift and savings groups.
+- 🚀 **[SMEData](https://smedata.com.ng)** – A VTU platform built with Laravel for airtime, data bundles, cable TV, electricity bills, and other digital services.
+- 💰 **[CycleSave](https://cyclesavewp.com)** – A ROSCA (rotating savings and credit association) engine for WordPress, enabling communities to run digital thrift and savings groups.
 - 🔌 Commercial WordPress plugins used for memberships, email marketing, CRM synchronization, and user management.
 
 ## Currently
@@ -29,4 +29,4 @@ I'm a WordPress product engineer who builds plugins, integrations, and SaaS prod
 
 - 🌐 Website — https://ibrahim.ng
 - 💼 LinkedIn — https://linkedin.com/in/ibrahimnasir
-- 🐦 X — https://x.com/Ibrahim_Nasir
+- 🐦 X — https://x.com/Ibrahim_Nasir_
