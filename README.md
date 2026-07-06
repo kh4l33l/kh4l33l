@@ -25,6 +25,14 @@ I'm a WordPress product engineer who builds plugins, integrations, and SaaS prod
 
 `WordPress` · `PHP` · `JavaScript` · `React` · `MySQL` · `REST APIs` · `OAuth` · `Webhooks` · `Git` · `Docker`
 
+## Toolbox
+
+- 🖥️ **Local dev** — [Cove](https://cove.run) for spinning up local WordPress sites (Caddy/FrankenPHP + MariaDB)
+- 🚀 **Live sites** — [SandyWP](https://sandywp.com) for hosting and deployments
+- 🤖 **AI pair** — Claude (Claude Code) for building, debugging, and documentation
+- 🧑‍💻 **Editor** — VS Code
+- ⚙️ **Everyday** — WP-CLI, Git & GitHub, Composer
+
 ## Find me
 
 - 🌐 Website — https://ibrahim.ng
